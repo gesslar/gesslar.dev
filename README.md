@@ -20,4 +20,4 @@ to the gentleness of my knuckles kneading.
 
 ## License
 
-[it's all yours, bb](https://unlicense.org)
+[it's all yours, bb](LICENSE.txt)
